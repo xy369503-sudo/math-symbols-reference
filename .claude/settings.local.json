@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(open /Users/lx/will/numberlist/math-symbols.html)",
+      "Bash(gh auth status)",
+      "Bash(git init)",
+      "Bash(git add math-symbols.html)",
+      "Bash(git commit:*)",
+      "Bash(gh repo create math-symbols-reference --public --source=. --remote=origin --push --description=\"A comprehensive HTML reference of 200+ mathematical symbols across 12 categories\")",
+      "Bash(gh api repos/xy369503-sudo/math-symbols-reference/pages --method POST --field source='{\"\"branch\"\":\"\"main\"\",\"\"path\"\":\"\"/\"\"}')",
+      "Bash(gh api:*)",
+      "Bash(git add -A)",
+      "Bash(git push)"
+    ]
+  }
+}
