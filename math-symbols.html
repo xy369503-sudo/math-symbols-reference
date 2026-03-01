@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math Symbols Reference</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f5f7fa;
+      color: #333;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      margin: 20px 0 10px;
+      font-size: 2em;
+      color: #1a237e;
+    }
+    .subtitle {
+      text-align: center;
+      color: #555;
+      margin-bottom: 30px;
+      font-size: 0.95em;
+    }
+    .toc {
+      max-width: 900px;
+      margin: 0 auto 30px;
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px 24px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+    .toc h2 { font-size: 1.1em; margin-bottom: 12px; color: #1a237e; }
+    .toc ul { display: flex; flex-wrap: wrap; gap: 8px 20px; list-style: none; }
+    .toc a {
+      color: #1565c0;
+      text-decoration: none;
+      font-size: 0.9em;
+    }
+    .toc a:hover { text-decoration: underline; }
+
+    .section {
+      max-width: 900px;
+      margin: 0 auto 36px;
+    }
+    .section h2 {
+      font-size: 1.25em;
+      color: #fff;
+      background: linear-gradient(135deg, #1565c0, #0d47a1);
+      padding: 10px 18px;
+      border-radius: 8px 8px 0 0;
+      margin: 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      border-radius: 0 0 8px 8px;
+      overflow: hidden;
+    }
+    thead tr { background: #e3f2fd; }
+    thead th {
+      padding: 10px 14px;
+      text-align: left;
+      font-size: 0.88em;
+      color: #0d47a1;
+      font-weight: 600;
+      border-bottom: 2px solid #bbdefb;
+    }
+    tbody tr:nth-child(even) { background: #f9fbe7; }
+    tbody tr:hover { background: #e8f5e9; }
+    td {
+      padding: 9px 14px;
+      border-bottom: 1px solid #e0e0e0;
+      font-size: 0.9em;
+      vertical-align: middle;
+    }
+    .sym {
+      font-size: 1.5em;
+      font-weight: bold;
+      color: #c62828;
+      text-align: center;
+      width: 60px;
+    }
+    .code {
+      font-family: 'Courier New', monospace;
+      background: #eceff1;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.85em;
+      color: #37474f;
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #888;
+      font-size: 0.85em;
+      padding-bottom: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Math Symbols Reference</h1>
+<p class="subtitle">A comprehensive reference covering arithmetic, sets, logic, calculus, Greek letters, geometry, linear algebra, statistics, and more</p>
+
+<div class="toc">
+  <h2>Table of Contents</h2>
+  <ul>
+    <li><a href="#basic">Basic Arithmetic</a></li>
+    <li><a href="#compare">Comparison</a></li>
+    <li><a href="#set">Set Theory</a></li>
+    <li><a href="#logic">Logic</a></li>
+    <li><a href="#calculus">Calculus</a></li>
+    <li><a href="#greek">Greek Letters</a></li>
+    <li><a href="#geometry">Geometry</a></li>
+    <li><a href="#linalg">Linear Algebra</a></li>
+    <li><a href="#stat">Statistics &amp; Probability</a></li>
+    <li><a href="#number">Number Theory &amp; Number Sets</a></li>
+    <li><a href="#arrow">Arrows</a></li>
+    <li><a href="#misc">Other Symbols</a></li>
+  </ul>
+</div>
+
+<!-- ==================== 1. Basic Arithmetic ==================== -->
+<div class="section" id="basic">
+  <h2>1. Basic Arithmetic Symbols</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Symbol</th><th>Name</th><th>HTML Entity</th><th>Example</th><th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="sym">+</td><td>Plus sign</td><td><span class="code">+</span></td><td>a + b = c</td><td>Addition operation</td></tr>
+      <tr><td class="sym">−</td><td>Minus sign</td><td><span class="code">&amp;minus;</span></td><td>a − b = c</td><td>Subtraction operation</td></tr>
+      <tr><td class="sym">×</td><td>Multiplication sign</td><td><span class="code">&amp;times;</span></td><td>a × b = c</td><td>Multiplication operation</td></tr>
+      <tr><td class="sym">·</td><td>Middle dot (multiply)</td><td><span class="code">&amp;middot;</span></td><td>a · b = c</td><td>Alternative multiplication notation</td></tr>
+      <tr><td class="sym">÷</td><td>Division sign (obelus)</td><td><span class="code">&amp;divide;</span></td><td>a ÷ b = c</td><td>Division operation</td></tr>
+      <tr><td class="sym">/</td><td>Slash (division)</td><td><span class="code">/</span></td><td>a / b = c</td><td>Alternative division notation</td></tr>
+      <tr><td class="sym">±</td><td>Plus-minus sign</td><td><span class="code">&amp;plusmn;</span></td><td>x = ±√a</td><td>Positive or negative</td></tr>
+      <tr><td class="sym">∓</td><td>Minus-plus sign</td><td><span class="code">&amp;#8723;</span></td><td>cos(a ± b) = cos a cos b ∓ sin a sin b</td><td>Opposite sign to ±</td></tr>
+      <tr><td class="sym">%</td><td>Percent sign</td><td><span class="code">%</span></td><td>50% = 0.5</td><td>Per hundred</td></tr>
+      <tr><td class="sym">‰</td><td>Per mille sign</td><td><span class="code">&amp;permil;</span></td><td>5‰ = 0.005</td><td>Per thousand</td></tr>
+      <tr><td class="sym">√</td><td>Square root</td><td><span class="code">&amp;radic;</span></td><td>√9 = 3</td><td>Square root operation</td></tr>
+      <tr><td class="sym">∛</td><td>Cube root</td><td><span class="code">&amp;#8731;</span></td><td>∛8 = 2</td><td>Cube root operation</td></tr>
+      <tr><td class="sym">∜</td><td>Fourth root</td><td><span class="code">&amp;#8732;</span></td><td>∜16 = 2</td><td>Fourth root operation</td></tr>
+      <tr><td class="sym">²</td><td>Squared</td><td><span class="code">&amp;sup2;</span></td><td>x² = x·x</td><td>Superscript 2, denotes squaring</td></tr>
+      <tr><td class="sym">³</td><td>Cubed</td><td><span class="code">&amp;sup3;</span></td><td>x³ = x·x·x</td><td>Superscript 3, denotes cubing</td></tr>
+      <tr><td class="sym">n!</td><td>Factorial</td><td><span class="code">!</span></td><td>5! = 120</td><td>n! = 1×2×3×…×n</td></tr>
+      <tr><td class="sym">|x|</td><td>Absolute value</td><td><span class="code">|</span></td><td>|−5| = 5</td><td>Absolute value of a number</td></tr>
+      <tr><td class="sym">∑</td><td>Summation</td><td><span class="code">&amp;sum;</span></td><td>∑ᵢ₌₁ⁿ i = n(n+1)/2</td><td>Sum of a series</td></tr>
+      <tr><td class="sym">∏</td><td>Product notation</td><td><span class="code">&amp;prod;</span></td><td>∏ᵢ₌₁ⁿ i = n!</td><td>Continued product</td></tr>
+      <tr><td class="sym">⌊x⌋</td><td>Floor</td><td><span class="code">&amp;lfloor; &amp;rfloor;</span></td><td>⌊3.7⌋ = 3</td><td>Greatest integer not exceeding x</td></tr>
+      <tr><td class="sym">⌈x⌉</td><td>Ceiling</td><td><span class="code">&amp;lceil; &amp;rceil;</span></td><td>⌈3.2⌉ = 4</td><td>Smallest integer not less than x</td></tr>
+      <tr><td class="sym">mod</td><td>Modulo</td><td><span class="code">mod</span></td><td>7 mod 3 = 1</td><td>Remainder operation</td></tr>
+      <tr><td class="sym">gcd</td><td>GCD</td><td><span class="code">gcd</span></td><td>gcd(12, 8) = 4</td><td>Greatest common divisor</td></tr>
+      <tr><td class="sym">lcm</td><td>LCM</td><td><span class="code">lcm</span></td><td>lcm(4, 6) = 12</td><td>Least common multiple</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ==================== 2. Comparison ==================== -->
+<div class="section" id="compare">
+  <h2>2. Comparison Symbols</h2>
+  <table>
+    <thead>
+      <tr><th>Symbol</th><th>Name</th><th>HTML Entity</th><th>Example</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="sym">=</td><td>Equals sign</td><td><span class="code">=</span></td><td>a = b</td><td>Both sides are equal</td></tr>
+      <tr><td class="sym">≠</td><td>Not equal sign</td><td><span class="code">&amp;ne;</span></td><td>a ≠ b</td><td>Both sides are not equal</td></tr>
+      <tr><td class="sym">≡</td><td>Identical to / Congruence</td><td><span class="code">&amp;equiv;</span></td><td>a ≡ b (mod n)</td><td>Identical to / congruent modulo n</td></tr>
+      <tr><td class="sym">≢</td><td>Not identical to</td><td><span class="code">&amp;#8802;</span></td><td>a ≢ b</td><td>Not identical to</td></tr>
+      <tr><td class="sym">&lt;</td><td>Less than</td><td><span class="code">&amp;lt;</span></td><td>a &lt; b</td><td>a is strictly less than b</td></tr>
+      <tr><td class="sym">&gt;</td><td>Greater than</td><td><span class="code">&amp;gt;</span></td><td>a &gt; b</td><td>a is strictly greater than b</td></tr>
+      <tr><td class="sym">≤</td><td>Less than or equal to</td><td><span class="code">&amp;le;</span></td><td>a ≤ b</td><td>a does not exceed b</td></tr>
+      <tr><td class="sym">≥</td><td>Greater than or equal to</td><td><span class="code">&amp;ge;</span></td><td>a ≥ b</td><td>a is not less than b</td></tr>
+      <tr><td class="sym">≪</td><td>Much less than</td><td><span class="code">&amp;ll;</span></td><td>ε ≪ 1</td><td>Much less than</td></tr>
+      <tr><td class="sym">≫</td><td>Much greater than</td><td><span class="code">&amp;gg;</span></td><td>N ≫ 1</td><td>Much greater than</td></tr>
+      <tr><td class="sym">≈</td><td>Approximately equal</td><td><span class="code">&amp;asymp;</span></td><td>π ≈ 3.14159</td><td>Approximately equal to</td></tr>
+      <tr><td class="sym">≃</td><td>Asymptotically equal</td><td><span class="code">&amp;sime;</span></td><td>f(x) ≃ g(x)</td><td>Asymptotically equal to</td></tr>
+      <tr><td class="sym">∝</td><td>Proportional to</td><td><span class="code">&amp;prop;</span></td><td>y ∝ x</td><td>y is proportional to x</td></tr>
+      <tr><td class="sym">~</td><td>Similar / Same order</td><td><span class="code">~</span></td><td>f(n) ~ g(n)</td><td>Same asymptotic order</td></tr>
+      <tr><td class="sym">≅</td><td>Congruent to</td><td><span class="code">&amp;cong;</span></td><td>△ABC ≅ △DEF</td><td>Geometric congruence</td></tr>
+      <tr><td class="sym">∼</td><td>Similar to</td><td><span class="code">&amp;sim;</span></td><td>△ABC ∼ △DEF</td><td>Geometric similarity</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ==================== 3. Set Theory ==================== -->
+<div class="section" id="set">
+  <h2>3. Set Theory Symbols</h2>
+  <table>
+    <thead>
+      <tr><th>Symbol</th><th>Name</th><th>HTML Entity</th><th>Example</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="sym">∈</td><td>Element of</td><td><span class="code">&amp;isin;</span></td><td>x ∈ A</td><td>x is an element of set A</td></tr>
+      <tr><td class="sym">∉</td><td>Not element of</td><td><span class="code">&amp;notin;</span></td><td>x ∉ A</td><td>x is not an element of set A</td></tr>
+      <tr><td class="sym">∋</td><td>Contains element</td><td><span class="code">&amp;ni;</span></td><td>A ∋ x</td><td>A contains element x</td></tr>
+      <tr><td class="sym">⊂</td><td>Proper subset</td><td><span class="code">&amp;sub;</span></td><td>A ⊂ B</td><td>A is a proper subset of B</td></tr>
+      <tr><td class="sym">⊃</td><td>Proper superset</td><td><span class="code">&amp;sup;</span></td><td>B ⊃ A</td><td>B strictly contains A</td></tr>
+      <tr><td class="sym">⊆</td><td>Subset</td><td><span class="code">&amp;sube;</span></td><td>A ⊆ B</td><td>A is a subset of B (including equality)</td></tr>
+      <tr><td class="sym">⊇</td><td>Superset</td><td><span class="code">&amp;supe;</span></td><td>B ⊇ A</td><td>B contains A (including equality)</td></tr>
+      <tr><td class="sym">⊄</td><td>Not a subset</td><td><span class="code">&amp;#8836;</span></td><td>A ⊄ B</td><td>A is not a subset of B</td></tr>
+      <tr><td class="sym">∪</td><td>Union</td><td><span class="code">&amp;cup;</span></td><td>A ∪ B</td><td>Union of sets A and B</td></tr>
+      <tr><td class="sym">∩</td><td>Intersection</td><td><span class="code">&amp;cap;</span></td><td>A ∩ B</td><td>Intersection of sets A and B</td></tr>
+      <tr><td class="sym">∖</td><td>Set difference</td><td><span class="code">&amp;#8726;</span></td><td>A ∖ B</td><td>Elements in A but not in B</td></tr>
+      <tr><td class="sym">△</td><td>Symmetric difference</td><td><span class="code">&amp;#8710;</span></td><td>A △ B</td><td>Symmetric difference of A and B</td></tr>
+      <tr><td class="sym">∅</td><td>Empty set</td><td><span class="code">&amp;empty;</span></td><td>A ∩ B = ∅</td><td>A set containing no elements</td></tr>
+      <tr><td class="sym">|A|</td><td>Cardinality</td><td><span class="code">|A|</span></td><td>|{1,2,3}| = 3</td><td>Number of elements in a set</td></tr>
+      <tr><td class="sym">Aᶜ</td><td>Complement</td><td><span class="code">A<sup>c</sup></span></td><td>Aᶜ = U ∖ A</td><td>Elements of the universal set not in A</td></tr>
+      <tr><td class="sym">𝒫(A)</td><td>Power set</td><td><span class="code">𝒫(A)</span></td><td>𝒫({1,2}) = {∅,{1},{2},{1,2}}</td><td>Set of all subsets of A</td></tr>
+      <tr><td class="sym">×</td><td>Cartesian product</td><td><span class="code">&amp;times;</span></td><td>A × B</td><td>Set of all ordered pairs from A and B</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ==================== 4. Logic ==================== -->
+<div class="section" id="logic">
+  <h2>4. Logic Symbols</h2>
+  <table>
+    <thead>
+      <tr><th>Symbol</th><th>Name</th><th>HTML Entity</th><th>Example</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="sym">∧</td><td>Logical AND (Conjunction)</td><td><span class="code">&amp;and;</span></td><td>P ∧ Q</td><td>P and Q are both true</td></tr>
+      <tr><td class="sym">∨</td><td>Logical OR (Disjunction)</td><td><span class="code">&amp;or;</span></td><td>P ∨ Q</td><td>At least one of P or Q is true</td></tr>
+      <tr><td class="sym">¬</td><td>Logical NOT (Negation)</td><td><span class="code">&amp;not;</span></td><td>¬P</td><td>Negation of P</td></tr>
+      <tr><td class="sym">⊕</td><td>Exclusive OR (XOR)</td><td><span class="code">&amp;oplus;</span></td><td>P ⊕ Q</td><td>P and Q have different truth values</td></tr>
+      <tr><td class="sym">→</td><td>Implication</td><td><span class="code">&amp;rarr;</span></td><td>P → Q</td><td>If P then Q</td></tr>
+      <tr><td class="sym">↔</td><td>Biconditional</td><td><span class="code">&amp;harr;</span></td><td>P ↔ Q</td><td>P if and only if Q</td></tr>
+      <tr><td class="sym">⇒</td><td>Entails / Implies</td><td><span class="code">&amp;rArr;</span></td><td>P ⇒ Q</td><td>P implies Q (stronger usage)</td></tr>
+      <tr><td class="sym">⇔</td><td>Logical equivalence</td><td><span class="code">&amp;hArr;</span></td><td>P ⇔ Q</td><td>P and Q are logically equivalent</td></tr>
+      <tr><td class="sym">∀</td><td>Universal quantifier</td><td><span class="code">&amp;forall;</span></td><td>∀x ∈ ℝ, x² ≥ 0</td><td>Holds for all…</td></tr>
+      <tr><td class="sym">∃</td><td>Existential quantifier</td><td><span class="code">&amp;exist;</span></td><td>∃x: f(x) = 0</td><td>There exists some… such that</td></tr>
+      <tr><td class="sym">∄</td><td>Does not exist</td><td><span class="code">&amp;#8708;</span></td><td>∄x: x² = −1 (x ∈ ℝ)</td><td>There does not exist</td></tr>
+      <tr><td class="sym">∃!</td><td>Unique existence</td><td><span class="code">∃!</span></td><td>∃! x: ax = b (a ≠ 0)</td><td>There exists a unique</td></tr>
+      <tr><td class="sym">⊤</td><td>Tautology (True)</td><td><span class="code">&amp;#8868;</span></td><td>P ∨ ¬P ≡ ⊤</td><td>Always-true proposition</td></tr>
+      <tr><td class="sym">⊥</td><td>Contradiction / Perpendicular</td><td><span class="code">&amp;perp;</span></td><td>P ∧ ¬P ≡ ⊥</td><td>Always-false proposition / perpendicular</td></tr>
+      <tr><td class="sym">⊢</td><td>Provable (turnstile)</td><td><span class="code">&amp;#8866;</span></td><td>Γ ⊢ φ</td><td>φ is provable from Γ</td></tr>
+      <tr><td class="sym">⊨</td><td>Semantic entailment</td><td><span class="code">&amp;#8872;</span></td><td>Γ ⊨ φ</td><td>Γ semantically entails φ</td></tr>
+      <tr><td class="sym">∴</td><td>Therefore</td><td><span class="code">&amp;there4;</span></td><td>∴ a = b</td><td>Thus, therefore</td></tr>
+      <tr><td class="sym">∵</td><td>Because</td><td><span class="code">&amp;because;</span></td><td>∵ a &gt; 0</td><td>Since, because</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ==================== 5. Calculus ==================== -->
+<div class="section" id="calculus">
+  <h2>5. Calculus Symbols</h2>
+  <table>
+    <thead>
+      <tr><th>Symbol</th><th>Name</th><th>HTML Entity</th><th>Example</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="sym">lim</td><td>Limit</td><td><span class="code">lim</span></td><td>lim(x→0) sin(x)/x = 1</td><td>Limit as x approaches a value</td></tr>
+      <tr><td class="sym">→</td><td>Approaches</td><td><span class="code">&amp;rarr;</span></td><td>x → ∞</td><td>Tends to, approaches</td></tr>
+      <tr><td class="sym">∞</td><td>Infinity</td><td><span class="code">&amp;infin;</span></td><td>lim(n→∞) 1/n = 0</td><td>Infinitely large</td></tr>
+      <tr><td class="sym">d</td><td>Differential operator</td><td><span class="code">d</span></td><td>d(x²)/dx = 2x</td><td>Leibniz differential notation</td></tr>
+      <tr><td class="sym">∂</td><td>Partial derivative</td><td><span class="code">&amp;part;</span></td><td>∂f/∂x</td><td>Partial derivative of a multivariable function</td></tr>
+      <tr><td class="sym">′</td><td>Prime (derivative)</td><td><span class="code">&amp;prime;</span></td><td>f′(x) = dy/dx</td><td>First-order derivative</td></tr>
+      <tr><td class="sym">″</td><td>Double prime (2nd derivative)</td><td><span class="code">&amp;Prime;</span></td><td>f″(x)</td><td>Second-order derivative</td></tr>
+      <tr><td class="sym">∫</td><td>Integral</td><td><span class="code">&amp;int;</span></td><td>∫f(x)dx</td><td>Indefinite integral</td></tr>
+      <tr><td class="sym">∬</td><td>Double integral</td><td><span class="code">&amp;#8748;</span></td><td>∬_D f(x,y)dA</td><td>Double integral</td></tr>
+      <tr><td class="sym">∭</td><td>Triple integral</td><td><span class="code">&amp;#8749;</span></td><td>∭_V f dV</td><td>Triple integral</td></tr>
+      <tr><td class="sym">∮</td><td>Contour integral</td><td><span class="code">&amp;oint;</span></td><td>∮_C F·dr</td><td>Integral along a closed curve</td></tr>
+      <tr><td class="sym">∇</td><td>Gradient (nabla)</td><td><span class="code">&amp;nabla;</span></td><td>∇f = (∂f/∂x, ∂f/∂y)</td><td>Gradient operator</td></tr>
+      <tr><td class="sym">Δ</td><td>Laplacian / Difference</td><td><span class="code">&amp;Delta;</span></td><td>Δf = ∂²f/∂x² + ∂²f/∂y²</td><td>Difference operator / Laplacian operator</td></tr>
+      <tr><td class="sym">O</td><td>Big O notation</td><td><span class="code">O</span></td><td>f(n) = O(n²)</td><td>Asymptotic upper bound</td></tr>
+      <tr><td class="sym">o</td><td>Little o notation</td><td><span class="code">o</span></td><td>f(x) = o(g(x))</td><td>Higher-order infinitesimal</td></tr>
+      <tr><td class="sym">Θ</td><td>Theta notation</td><td><span class="code">&amp;Theta;</span></td><td>f(n) = Θ(n log n)</td><td>Asymptotically tight bound</td></tr>
+      <tr><td class="sym">max</td><td>Maximum</td><td><span class="code">max</span></td><td>max{a, b}</td><td>Take the maximum value</td></tr>
+      <tr><td class="sym">min</td><td>Minimum</td><td><span class="code">min</span></td><td>min{a, b}</td><td>Take the minimum value</td></tr>
+      <tr><td class="sym">sup</td><td>Supremum</td><td><span class="code">sup</span></td><td>sup S</td><td>Least upper bound</td></tr>
+      <tr><td class="sym">inf</td><td>Infimum</td><td><span class="code">inf</span></td><td>inf S</td><td>Greatest lower bound</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ==================== 6. Greek Letters ==================== -->
+<div class="section" id="greek">
+  <h2>6. Greek Letters</h2>
+  <table>
+    <thead>
+      <tr><th>Lowercase</th><th>Uppercase</th><th>Name</th><th>HTML Entity (lower/upper)</th><th>Common Usage</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="sym">α</td><td class="sym">Α</td><td>Alpha</td><td><span class="code">&amp;alpha; / &amp;Alpha;</span></td><td>Angle, coefficient, significance level</td></tr>
+      <tr><td class="sym">β</td><td class="sym">Β</td><td>Beta</td><td><span class="code">&amp;beta; / &amp;Beta;</span></td><td>Regression coefficient, Beta function, angle</td></tr>
+      <tr><td class="sym">γ</td><td class="sym">Γ</td><td>Gamma</td><td><span class="code">&amp;gamma; / &amp;Gamma;</span></td><td>Gamma function, Euler constant, angle</td></tr>
+      <tr><td class="sym">δ</td><td class="sym">Δ</td><td>Delta</td><td><span class="code">&amp;delta; / &amp;Delta;</span></td><td>Change, difference, Kronecker delta</td></tr>
+      <tr><td class="sym">ε</td><td class="sym">Ε</td><td>Epsilon</td><td><span class="code">&amp;epsilon; / &amp;Epsilon;</span></td><td>Infinitesimal quantity, error term</td></tr>
+      <tr><td class="sym">ζ</td><td class="sym">Ζ</td><td>Zeta</td><td><span class="code">&amp;zeta; / &amp;Zeta;</span></td><td>Riemann zeta function</td></tr>
+      <tr><td class="sym">η</td><td class="sym">Η</td><td>Eta</td><td><span class="code">&amp;eta; / &amp;Eta;</span></td><td>Efficiency, refractive index, learning rate</td></tr>
+      <tr><td class="sym">θ</td><td class="sym">Θ</td><td>Theta</td><td><span class="code">&amp;theta; / &amp;Theta;</span></td><td>Angle, asymptotic bound, parameter</td></tr>
+      <tr><td class="sym">ι</td><td class="sym">Ι</td><td>Iota</td><td><span class="code">&amp;iota; / &amp;Iota;</span></td><td>Index mapping</td></tr>
+      <tr><td class="sym">κ</td><td class="sym">Κ</td><td>Kappa</td><td><span class="code">&amp;kappa; / &amp;Kappa;</span></td><td>Curvature, thermal conductivity, condition number</td></tr>
+      <tr><td class="sym">λ</td><td class="sym">Λ</td><td>Lambda</td><td><span class="code">&amp;lambda; / &amp;Lambda;</span></td><td>Eigenvalue, Poisson parameter, wavelength</td></tr>
+      <tr><td class="sym">μ</td><td class="sym">Μ</td><td>Mu</td><td><span class="code">&amp;mu; / &amp;Mu;</span></td><td>Mean, micro (10⁻⁶), permeability</td></tr>
+      <tr><td class="sym">ν</td><td class="sym">Ν</td><td>Nu</td><td><span class="code">&amp;nu; / &amp;Nu;</span></td><td>Degrees of freedom, frequency</td></tr>
+      <tr><td class="sym">ξ</td><td class="sym">Ξ</td><td>Xi</td><td><span class="code">&amp;xi; / &amp;Xi;</span></td><td>Random variable</td></tr>
+      <tr><td class="sym">π</td><td class="sym">Π</td><td>Pi</td><td><span class="code">&amp;pi; / &amp;Pi;</span></td><td>Pi ≈ 3.14159 / Product notation</td></tr>
+      <tr><td class="sym">ρ</td><td class="sym">Ρ</td><td>Rho</td><td><span class="code">&amp;rho; / &amp;Rho;</span></td><td>Density, correlation coefficient, spectral radius</td></tr>
+      <tr><td class="sym">σ</td><td class="sym">Σ</td><td>Sigma</td><td><span class="code">&amp;sigma; / &amp;Sigma;</span></td><td>Standard deviation / Summation symbol</td></tr>
+      <tr><td class="sym">τ</td><td class="sym">Τ</td><td>Tau</td><td><span class="code">&amp;tau; / &amp;Tau;</span></td><td>Time constant, torque, Tau = 2π</td></tr>
+      <tr><td class="sym">υ</td><td class="sym">Υ</td><td>Upsilon</td><td><span class="code">&amp;upsilon; / &amp;Upsilon;</span></td><td>Rarely used in mathematics</td></tr>
+      <tr><td class="sym">φ</td><td class="sym">Φ</td><td>Phi</td><td><span class="code">&amp;phi; / &amp;Phi;</span></td><td>Golden ratio, Euler's totient function, angle</td></tr>
+      <tr><td class="sym">χ</td><td class="sym">Χ</td><td>Chi</td><td><span class="code">&amp;chi; / &amp;Chi;</span></td><td>Chi-squared distribution, characteristic function</td></tr>
+      <tr><td class="sym">ψ</td><td class="sym">Ψ</td><td>Psi</td><td><span class="code">&amp;psi; / &amp;Psi;</span></td><td>Wave function, digamma function</td></tr>
+      <tr><td class="sym">ω</td><td class="sym">Ω</td><td>Omega</td><td><span class="code">&amp;omega; / &amp;Omega;</span></td><td>Angular frequency, sample space, big Ω lower bound</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ==================== 7. Geometry ==================== -->
+<div class="section" id="geometry">
+  <h2>7. Geometry Symbols</h2>
+  <table>
+    <thead>
+      <tr><th>Symbol</th><th>Name</th><th>HTML Entity</th><th>Example</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="sym">∠</td><td>Angle</td><td><span class="code">&amp;ang;</span></td><td>∠ABC = 90°</td><td>Angle symbol</td></tr>
+      <tr><td class="sym">°</td><td>Degree</td><td><span class="code">&amp;deg;</span></td><td>90° = π/2 rad</td><td>Angle unit: degree</td></tr>
+      <tr><td class="sym">′</td><td>Arcminute</td><td><span class="code">&amp;prime;</span></td><td>30′ = 0.5°</td><td>Angle unit: arcminute (1/60 degree)</td></tr>
+      <tr><td class="sym">″</td><td>Arcsecond</td><td><span class="code">&amp;Prime;</span></td><td>60″ = 1′</td><td>Angle unit: arcsecond (1/60 arcminute)</td></tr>
+      <tr><td class="sym">⊥</td><td>Perpendicular</td><td><span class="code">&amp;perp;</span></td><td>AB ⊥ CD</td><td>Two lines are perpendicular</td></tr>
+      <tr><td class="sym">∥</td><td>Parallel</td><td><span class="code">&amp;#8741;</span></td><td>AB ∥ CD</td><td>Two lines are parallel</td></tr>
+      <tr><td class="sym">≅</td><td>Congruent</td><td><span class="code">&amp;cong;</span></td><td>△ABC ≅ △DEF</td><td>Identical shape and size</td></tr>
+      <tr><td class="sym">∼</td><td>Similar</td><td><span class="code">&amp;sim;</span></td><td>△ABC ∼ △DEF</td><td>Same shape, possibly different size</td></tr>
+      <tr><td class="sym">π</td><td>Pi</td><td><span class="code">&amp;pi;</span></td><td>C = 2πr</td><td>π ≈ 3.14159265…</td></tr>
+      <tr><td class="sym">△</td><td>Triangle</td><td><span class="code">&amp;#9651;</span></td><td>△ABC</td><td>Triangle symbol</td></tr>
+      <tr><td class="sym">□</td><td>Square / Rectangle</td><td><span class="code">&amp;#9633;</span></td><td>□ABCD</td><td>Quadrilateral symbol</td></tr>
+      <tr><td class="sym">○</td><td>Circle</td><td><span class="code">&amp;#9675;</span></td><td>○O</td><td>Circle symbol</td></tr>
+      <tr><td class="sym">⌒</td><td>Arc</td><td><span class="code">&amp;#8992;</span></td><td>⌒AB</td><td>Arc AB</td></tr>
+      <tr><td class="sym">→</td><td>Vector</td><td><span class="code">&amp;rarr;</span></td><td>→AB or a⃗</td><td>Directed line segment / vector</td></tr>
+      <tr><td class="sym">|AB|</td><td>Segment length</td><td><span class="code">|AB|</span></td><td>|AB| = 5</td><td>Length of segment AB</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ==================== 8. Linear Algebra ==================== -->
+<div class="section" id="linalg">
+  <h2>8. Linear Algebra Symbols</h2>
+  <table>
+    <thead>
+      <tr><th>Symbol</th><th>Name</th><th>HTML Entity</th><th>Example</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="sym">·</td><td>Dot product (inner product)</td><td><span class="code">&amp;middot;</span></td><td>a · b = |a||b|cosθ</td><td>Vector dot product</td></tr>
+      <tr><td class="sym">×</td><td>Cross product (outer product)</td><td><span class="code">&amp;times;</span></td><td>a × b</td><td>Vector cross product; result is perpendicular to both</td></tr>
+      <tr><td class="sym">⊗</td><td>Tensor / Kronecker product</td><td><span class="code">&amp;otimes;</span></td><td>A ⊗ B</td><td>Tensor product</td></tr>
+      <tr><td class="sym">‖v‖</td><td>Norm</td><td><span class="code">&#8214;v&#8214;</span></td><td>‖v‖ = √(v·v)</td><td>Norm (length) of a vector</td></tr>
+      <tr><td class="sym">det</td><td>Determinant</td><td><span class="code">det</span></td><td>det(A) = |A|</td><td>Determinant of a square matrix</td></tr>
+      <tr><td class="sym">tr</td><td>Trace</td><td><span class="code">tr</span></td><td>tr(A) = ∑ aᵢᵢ</td><td>Sum of diagonal elements</td></tr>
+      <tr><td class="sym">Aᵀ</td><td>Transpose</td><td><span class="code">A<sup>T</sup></span></td><td>(AB)ᵀ = BᵀAᵀ</td><td>Rows and columns exchanged</td></tr>
+      <tr><td class="sym">A⁻¹</td><td>Inverse matrix</td><td><span class="code">A<sup>-1</sup></span></td><td>AA⁻¹ = I</td><td>Product with A gives identity matrix</td></tr>
+      <tr><td class="sym">A†</td><td>Conjugate transpose (Hermitian)</td><td><span class="code">A<sup>†</sup></span></td><td>A† = (Ā)ᵀ</td><td>Hermitian conjugate, common in quantum mechanics</td></tr>
+      <tr><td class="sym">rank</td><td>Rank</td><td><span class="code">rank</span></td><td>rank(A)</td><td>Rank of a matrix</td></tr>
+      <tr><td class="sym">ker</td><td>Kernel (null space)</td><td><span class="code">ker</span></td><td>ker(A) = {x: Ax=0}</td><td>Null space of a linear map</td></tr>
+      <tr><td class="sym">im</td><td>Image (column space)</td><td><span class="code">im</span></td><td>im(A)</td><td>Range of a linear map</td></tr>
+      <tr><td class="sym">λ</td><td>Eigenvalue</td><td><span class="code">&amp;lambda;</span></td><td>Av = λv</td><td>Solution to the characteristic equation</td></tr>
+      <tr><td class="sym">I</td><td>Identity matrix</td><td><span class="code">I</span></td><td>AI = IA = A</td><td>Diagonal entries are 1, rest are 0</td></tr>
+      <tr><td class="sym">O</td><td>Zero matrix</td><td><span class="code">O</span></td><td>A + O = A</td><td>All entries are zero</td></tr>
+      <tr><td class="sym">⟨u,v⟩</td><td>Inner product</td><td><span class="code">&amp;lang;u,v&amp;rang;</span></td><td>⟨u,v⟩ = uᵀv</td><td>Vector inner product</td></tr>
+      <tr><td class="sym">⊕</td><td>Direct sum</td><td><span class="code">&amp;oplus;</span></td><td>V = U ⊕ W</td><td>Direct sum of subspaces</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ==================== 9. Statistics & Probability ==================== -->
+<div class="section" id="stat">
+  <h2>9. Statistics &amp; Probability Symbols</h2>
+  <table>
+    <thead>
+      <tr><th>Symbol</th><th>Name</th><th>HTML Entity</th><th>Example</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="sym">P</td><td>Probability</td><td><span class="code">P</span></td><td>P(A) = 0.5</td><td>Probability of event A occurring</td></tr>
+      <tr><td class="sym">P(A|B)</td><td>Conditional probability</td><td><span class="code">P(A|B)</span></td><td>P(A|B) = P(A∩B)/P(B)</td><td>Probability of A given B has occurred</td></tr>
+      <tr><td class="sym">E[X]</td><td>Expected value</td><td><span class="code">E[X]</span></td><td>E[X] = ∑ xᵢP(xᵢ)</td><td>Mathematical expectation of a random variable</td></tr>
+      <tr><td class="sym">Var(X)</td><td>Variance</td><td><span class="code">Var(X)</span></td><td>Var(X) = E[(X−μ)²]</td><td>Expected squared deviation from the mean</td></tr>
+      <tr><td class="sym">σ</td><td>Standard deviation</td><td><span class="code">&amp;sigma;</span></td><td>σ = √Var(X)</td><td>Square root of variance</td></tr>
+      <tr><td class="sym">μ</td><td>Population mean</td><td><span class="code">&amp;mu;</span></td><td>μ = E[X]</td><td>Expected value of the distribution</td></tr>
+      <tr><td class="sym">x̄</td><td>Sample mean</td><td><span class="code">x&#772;</span></td><td>x̄ = (1/n)∑xᵢ</td><td>Arithmetic mean of sample data</td></tr>
+      <tr><td class="sym">Cov</td><td>Covariance</td><td><span class="code">Cov</span></td><td>Cov(X,Y) = E[(X−μₓ)(Y−μᵧ)]</td><td>Joint variation of two variables</td></tr>
+      <tr><td class="sym">ρ</td><td>Correlation coefficient</td><td><span class="code">&amp;rho;</span></td><td>ρ = Cov(X,Y)/(σₓσᵧ)</td><td>Pearson correlation coefficient, range [−1,1]</td></tr>
+      <tr><td class="sym">~</td><td>Distributed as</td><td><span class="code">~</span></td><td>X ~ N(μ, σ²)</td><td>Random variable X follows a distribution</td></tr>
+      <tr><td class="sym">N(μ,σ²)</td><td>Normal distribution</td><td><span class="code">N(μ,σ²)</span></td><td>X ~ N(0,1)</td><td>Gaussian (bell curve) distribution</td></tr>
+      <tr><td class="sym">Φ</td><td>Standard normal CDF</td><td><span class="code">&amp;Phi;</span></td><td>Φ(z) = P(Z ≤ z)</td><td>Cumulative distribution function of N(0,1)</td></tr>
+      <tr><td class="sym">χ²</td><td>Chi-squared distribution</td><td><span class="code">&amp;chi;&sup2;</span></td><td>X ~ χ²(k)</td><td>Chi-squared with k degrees of freedom</td></tr>
+      <tr><td class="sym">C(n,k)</td><td>Combination</td><td><span class="code">C(n,k)</span></td><td>C(n,k) = n!/(k!(n−k)!)</td><td>Number of ways to choose k from n</td></tr>
+      <tr><td class="sym">P(n,k)</td><td>Permutation</td><td><span class="code">P(n,k)</span></td><td>P(n,k) = n!/(n−k)!</td><td>Ordered arrangements of k items from n</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ==================== 10. Number Theory & Number Sets ==================== -->
+<div class="section" id="number">
+  <h2>10. Number Theory &amp; Number Sets</h2>
+  <table>
+    <thead>
+      <tr><th>Symbol</th><th>Name</th><th>HTML Entity</th><th>Example</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="sym">ℕ</td><td>Natural numbers</td><td><span class="code">&amp;#8469;</span></td><td>ℕ = {0,1,2,3,…}</td><td>Natural numbers (0 may or may not be included)</td></tr>
+      <tr><td class="sym">ℤ</td><td>Integers</td><td><span class="code">&amp;#8484;</span></td><td>ℤ = {…,−2,−1,0,1,2,…}</td><td>All integers</td></tr>
+      <tr><td class="sym">ℚ</td><td>Rational numbers</td><td><span class="code">&amp;#8474;</span></td><td>ℚ = {p/q | p,q∈ℤ, q≠0}</td><td>Numbers expressible as fractions</td></tr>
+      <tr><td class="sym">ℝ</td><td>Real numbers</td><td><span class="code">&amp;#8477;</span></td><td>ℝ includes rationals and irrationals</td><td>All real numbers</td></tr>
+      <tr><td class="sym">ℂ</td><td>Complex numbers</td><td><span class="code">&amp;#8450;</span></td><td>ℂ = {a+bi | a,b∈ℝ}</td><td>All complex numbers</td></tr>
+      <tr><td class="sym">i</td><td>Imaginary unit</td><td><span class="code">i</span></td><td>i² = −1</td><td>Imaginary unit</td></tr>
+      <tr><td class="sym">Re(z)</td><td>Real part</td><td><span class="code">Re(z)</span></td><td>Re(3+4i) = 3</td><td>Real part of a complex number</td></tr>
+      <tr><td class="sym">Im(z)</td><td>Imaginary part</td><td><span class="code">Im(z)</span></td><td>Im(3+4i) = 4</td><td>Imaginary part of a complex number</td></tr>
+      <tr><td class="sym">z̄</td><td>Complex conjugate</td><td><span class="code">z&#772;</span></td><td>Conjugate of 3+4i is 3−4i</td><td>Negate the imaginary part</td></tr>
+      <tr><td class="sym">|z|</td><td>Modulus (complex)</td><td><span class="code">|z|</span></td><td>|3+4i| = 5</td><td>Distance from the origin in the complex plane</td></tr>
+      <tr><td class="sym">e</td><td>Euler's number</td><td><span class="code">e</span></td><td>e ≈ 2.71828…</td><td>Base of the natural logarithm</td></tr>
+      <tr><td class="sym">ln</td><td>Natural logarithm</td><td><span class="code">ln</span></td><td>ln(e) = 1</td><td>Logarithm base e</td></tr>
+      <tr><td class="sym">log</td><td>Common logarithm</td><td><span class="code">log</span></td><td>log(100) = 2</td><td>Logarithm base 10 (default)</td></tr>
+      <tr><td class="sym">log_b</td><td>Logarithm base b</td><td><span class="code">log_b</span></td><td>log₂(8) = 3</td><td>Change of base: log_b(x) = ln(x)/ln(b)</td></tr>
+      <tr><td class="sym">φ</td><td>Golden ratio</td><td><span class="code">&amp;phi;</span></td><td>φ = (1+√5)/2 ≈ 1.618</td><td>Golden section ratio</td></tr>
+      <tr><td class="sym">γ</td><td>Euler–Mascheroni constant</td><td><span class="code">&amp;gamma;</span></td><td>γ ≈ 0.5772…</td><td>Limit of the difference between harmonic series and ln</td></tr>
+      <tr><td class="sym">p|n</td><td>Divides</td><td><span class="code">p|n</span></td><td>3 | 9</td><td>p divides n evenly</td></tr>
+      <tr><td class="sym">p∤n</td><td>Does not divide</td><td><span class="code">p&amp;#8740;n</span></td><td>3 ∤ 7</td><td>p does not divide n</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ==================== 11. Arrows ==================== -->
+<div class="section" id="arrow">
+  <h2>11. Arrow Symbols</h2>
+  <table>
+    <thead>
+      <tr><th>Symbol</th><th>Name</th><th>HTML Entity</th><th>Typical Usage</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="sym">→</td><td>Right arrow</td><td><span class="code">&amp;rarr;</span></td><td>f: A → B</td><td>Function mapping / implication / approaches</td></tr>
+      <tr><td class="sym">←</td><td>Left arrow</td><td><span class="code">&amp;larr;</span></td><td>a ← b</td><td>Assignment / reverse implication</td></tr>
+      <tr><td class="sym">↑</td><td>Up arrow</td><td><span class="code">&amp;uarr;</span></td><td>f(x) ↑ ∞</td><td>Increasing towards infinity</td></tr>
+      <tr><td class="sym">↓</td><td>Down arrow</td><td><span class="code">&amp;darr;</span></td><td>f(x) ↓ 0</td><td>Decreasing towards zero</td></tr>
+      <tr><td class="sym">↔</td><td>Bidirectional arrow</td><td><span class="code">&amp;harr;</span></td><td>P ↔ Q</td><td>If and only if</td></tr>
+      <tr><td class="sym">⇒</td><td>Double right arrow</td><td><span class="code">&amp;rArr;</span></td><td>P ⇒ Q</td><td>Logical entailment</td></tr>
+      <tr><td class="sym">⇐</td><td>Double left arrow</td><td><span class="code">&amp;lArr;</span></td><td>Q ⇐ P</td><td>Reverse logical implication</td></tr>
+      <tr><td class="sym">⇔</td><td>Double bidirectional arrow</td><td><span class="code">&amp;hArr;</span></td><td>P ⇔ Q</td><td>Logical equivalence</td></tr>
+      <tr><td class="sym">↦</td><td>Maps to</td><td><span class="code">&amp;#8614;</span></td><td>x ↦ x²</td><td>Specific mapping rule for elements</td></tr>
+      <tr><td class="sym">↩</td><td>Injection (hook arrow)</td><td><span class="code">&amp;#8617;</span></td><td>f: A ↩ B</td><td>Injective (one-to-one) function</td></tr>
+      <tr><td class="sym">↠</td><td>Surjection (two-headed arrow)</td><td><span class="code">&amp;#8608;</span></td><td>f: A ↠ B</td><td>Surjective (onto) function</td></tr>
+      <tr><td class="sym">⟶</td><td>Long right arrow</td><td><span class="code">&amp;#10230;</span></td><td>Used above/below limits</td><td>Longer approach arrow</td></tr>
+      <tr><td class="sym">⟸</td><td>Long double left arrow</td><td><span class="code">&amp;#10232;</span></td><td>Q ⟸ P</td><td>Longer reverse logical implication</td></tr>
+      <tr><td class="sym">⟺</td><td>Long double bidirectional</td><td><span class="code">&amp;#10234;</span></td><td>P ⟺ Q</td><td>Longer logical equivalence</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ==================== 12. Other Symbols ==================== -->
+<div class="section" id="misc">
+  <h2>12. Other Common Symbols</h2>
+  <table>
+    <thead>
+      <tr><th>Symbol</th><th>Name</th><th>HTML Entity</th><th>Example</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="sym">…</td><td>Horizontal ellipsis</td><td><span class="code">&amp;hellip;</span></td><td>1, 2, 3, …, n</td><td>Horizontal omission, continuation</td></tr>
+      <tr><td class="sym">⋮</td><td>Vertical ellipsis</td><td><span class="code">&amp;vellip;</span></td><td>Vertical omission in matrices</td><td>Vertical omission</td></tr>
+      <tr><td class="sym">⋱</td><td>Diagonal ellipsis</td><td><span class="code">&amp;dtdot;</span></td><td>Diagonal omission in matrices</td><td>Diagonal omission</td></tr>
+      <tr><td class="sym">∞</td><td>Infinity</td><td><span class="code">&amp;infin;</span></td><td>∫₋∞^∞ e^(−x²)dx = √π</td><td>The concept of infinity</td></tr>
+      <tr><td class="sym">∄</td><td>Does not exist</td><td><span class="code">&amp;#8708;</span></td><td>∄ x ∈ ℝ: x² = −1</td><td>Negated existential quantifier</td></tr>
+      <tr><td class="sym">∎</td><td>End of proof (QED, solid)</td><td><span class="code">&amp;#8718;</span></td><td>∎ at end of proof</td><td>Tombstone / halmos; marks end of proof</td></tr>
+      <tr><td class="sym">□</td><td>End of proof (QED, hollow)</td><td><span class="code">&amp;#9633;</span></td><td>□ at end of proof</td><td>Alternative QED mark</td></tr>
+      <tr><td class="sym">≝</td><td>Defined as</td><td><span class="code">&amp;#8797;</span></td><td>a ≝ b²+1</td><td>Used for definitions</td></tr>
+      <tr><td class="sym">:=</td><td>Definitional assignment</td><td><span class="code">:=</span></td><td>x := 5</td><td>Define x to be 5</td></tr>
+      <tr><td class="sym">≈</td><td>Approximately equal</td><td><span class="code">&amp;asymp;</span></td><td>√2 ≈ 1.414</td><td>Approximately equal to</td></tr>
+      <tr><td class="sym">∝</td><td>Proportional to</td><td><span class="code">&amp;prop;</span></td><td>F ∝ 1/r²</td><td>Proportional</td></tr>
+      <tr><td class="sym">∘</td><td>Function composition</td><td><span class="code">&amp;#8728;</span></td><td>(f ∘ g)(x) = f(g(x))</td><td>Composition of functions</td></tr>
+      <tr><td class="sym">⌀</td><td>Diameter symbol</td><td><span class="code">&amp;#8960;</span></td><td>⌀ 10mm</td><td>Diameter (engineering / geometry)</td></tr>
+      <tr><td class="sym">‖</td><td>Double vertical bar</td><td><span class="code">&amp;#8214;</span></td><td>‖v‖</td><td>Norm / parallel</td></tr>
+      <tr><td class="sym">⟨ ⟩</td><td>Angle brackets</td><td><span class="code">&amp;lang; &amp;rang;</span></td><td>⟨x, y⟩</td><td>Inner product / sequence</td></tr>
+      <tr><td class="sym">{}</td><td>Curly braces</td><td><span class="code">{ }</span></td><td>{x | x &gt; 0}</td><td>Set-builder notation</td></tr>
+      <tr><td class="sym">⌊ ⌋</td><td>Floor brackets</td><td><span class="code">&amp;lfloor; &amp;rfloor;</span></td><td>⌊π⌋ = 3</td><td>Round down to the nearest integer</td></tr>
+      <tr><td class="sym">⌈ ⌉</td><td>Ceiling brackets</td><td><span class="code">&amp;lceil; &amp;rceil;</span></td><td>⌈e⌉ = 3</td><td>Round up to the nearest integer</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<footer>
+  <p>200+ mathematical symbols across 12 categories · Arithmetic · Set Theory · Logic · Calculus · Greek Letters · Geometry · Linear Algebra · Statistics · Number Theory · Arrows &amp; more</p>
+  <p style="margin-top:6px;">The beauty of mathematics, expressed in symbols · Math Symbols Reference</p>
+</footer>
+
+</body>
+</html>
